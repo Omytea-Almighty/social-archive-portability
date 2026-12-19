@@ -1,0 +1,16 @@
+# 这个仓库的每次提交都会公开。真实的转发包和归档不能进来，只放行 samples/ 里的虚构样本。
+*.zip
+聊天记录*
+*.sqlite*
+*.db
+*.plist
+manifest.json
+records.jsonl
+SHA256SUMS
+originals/
+media/
+.incoming/
+!samples/**
+
+__pycache__/
+.DS_Store

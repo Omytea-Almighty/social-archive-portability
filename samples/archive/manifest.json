@@ -1,0 +1,243 @@
+{
+ "format": "social-archive",
+ "version": "0.1",
+ "written_by": "social_archive 0.1.0",
+ "sources": [
+  {
+   "id": "s1",
+   "app": "WeChat",
+   "app_version": null,
+   "app_version_why": "person_did_not_say",
+   "way_in": "forwarded_by_person",
+   "may_teach": "unknown",
+   "may_teach_why": "person_did_not_say"
+  }
+ ],
+ "chats": [
+  {
+   "id": "c1",
+   "title": "和阿宁",
+   "title_from": "person",
+   "account": null,
+   "account_why": "source_gave_none",
+   "complete": null,
+   "complete_why": "cannot_tell"
+  },
+  {
+   "id": "c2",
+   "title": "周末爬山",
+   "title_from": "person",
+   "account": null,
+   "account_why": "source_gave_none",
+   "complete": null,
+   "complete_why": "cannot_tell"
+  }
+ ],
+ "originals": [
+  {
+   "sha256": "3bfe62460c048f273cc7d4d4772df8e11e52d01afe721c99e7e6d7704b7f9b05",
+   "bytes": 1680,
+   "path": "originals/3bfe62460c048f273cc7d4d4772df8e11e52d01afe721c99e7e6d7704b7f9b05.zip",
+   "name": "聊天记录_20260503_214512.zip",
+   "source": "s1",
+   "chats": [
+    "c1"
+   ],
+   "records": 100,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:00Z"
+  },
+  {
+   "sha256": "792a102249597bd9993a3e1f6a232d528c6181839ac03d1a70cf3fa2211cb065",
+   "bytes": 1233,
+   "path": "originals/792a102249597bd9993a3e1f6a232d528c6181839ac03d1a70cf3fa2211cb065.zip",
+   "name": "聊天记录_20260504_081020.zip",
+   "source": "s1",
+   "chats": [
+    "c1"
+   ],
+   "records": 75,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:01Z"
+  },
+  {
+   "sha256": "22940c015a818909d7f1cbb92c1d1698acc05e730f75caecc0d7e9590707e083",
+   "bytes": 1277,
+   "path": "originals/22940c015a818909d7f1cbb92c1d1698acc05e730f75caecc0d7e9590707e083.zip",
+   "name": "聊天记录_20260510_200733.zip",
+   "source": "s1",
+   "chats": [
+    "c1"
+   ],
+   "records": 40,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:02Z"
+  },
+  {
+   "sha256": "c1ce7e1eb44e6dcc563fc2e5c9a249e6b87c85ce37957a78ced8a7e83128d6f1",
+   "bytes": 846,
+   "path": "originals/c1ce7e1eb44e6dcc563fc2e5c9a249e6b87c85ce37957a78ced8a7e83128d6f1.zip",
+   "name": "聊天记录_20260511_120001.zip",
+   "source": "s1",
+   "chats": [
+    "c1"
+   ],
+   "records": 21,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:03Z"
+  },
+  {
+   "sha256": "f160d4303194a886869a5a550d287c1528dcad1248ba7c28f35a61b02acb2f08",
+   "bytes": 748,
+   "path": "originals/f160d4303194a886869a5a550d287c1528dcad1248ba7c28f35a61b02acb2f08.zip",
+   "name": "聊天记录_20260509_230102.zip",
+   "source": "s1",
+   "chats": [
+    "c2"
+   ],
+   "records": 14,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:04Z"
+  },
+  {
+   "sha256": "5407095aa708946d9ed9549b3dc94f4c2e32c532e0b64d6afb1b227d62adf4cd",
+   "bytes": 289,
+   "path": "originals/5407095aa708946d9ed9549b3dc94f4c2e32c532e0b64d6afb1b227d62adf4cd.zip",
+   "name": "聊天记录_20260510_091500.zip",
+   "source": "s1",
+   "chats": [
+    "c2"
+   ],
+   "records": 8,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:05Z"
+  },
+  {
+   "sha256": "30a53f331b17740373966bf0ea0e16e7b84f2286a333e0cdfc345aef1f4e98df",
+   "bytes": 157,
+   "path": "originals/30a53f331b17740373966bf0ea0e16e7b84f2286a333e0cdfc345aef1f4e98df.zip",
+   "name": "聊天记录_20260510_091640.zip",
+   "source": "s1",
+   "chats": [
+    "c2"
+   ],
+   "records": 1,
+   "own_name": "林小满",
+   "own_account": null,
+   "own_account_why": "source_gave_none",
+   "made_at": null,
+   "made_at_why": "source_gave_none",
+   "system": null,
+   "system_why": "source_gave_none",
+   "added_at": "2026-12-19T10:00:06Z"
+  }
+ ],
+ "media": [
+  {
+   "sha256": "e55885e664a73ef21d6cf6f602e60297d9486361f12037e0fa0d2dcc5b475557",
+   "bytes": 88,
+   "path": "media/e55885e664a73ef21d6cf6f602e60297d9486361f12037e0fa0d2dcc5b475557.png"
+  },
+  {
+   "sha256": "5df4cf05eff155c11384228adc4c126b1e30090d5563005280e8e3f91c1947de",
+   "bytes": 88,
+   "path": "media/5df4cf05eff155c11384228adc4c126b1e30090d5563005280e8e3f91c1947de.png"
+  },
+  {
+   "sha256": "16d38e3e65c6c364f37ef1bf328633303121269d4629e60e8a0c8f513b793687",
+   "bytes": 700,
+   "path": "media/16d38e3e65c6c364f37ef1bf328633303121269d4629e60e8a0c8f513b793687.pdf"
+  },
+  {
+   "sha256": "852ecd4c09eba70cb79b126371afec2691119d4d49359099f4909f9534a432a9",
+   "bytes": 256,
+   "path": "media/852ecd4c09eba70cb79b126371afec2691119d4d49359099f4909f9534a432a9.mp4"
+  }
+ ],
+ "counts": {
+  "message": 233
+ },
+ "gaps": [
+  {
+   "what": "messages",
+   "why": "no_shared_messages",
+   "chat": "c1",
+   "from": "792a102249597bd9-0075",
+   "to": "22940c015a818909-0001",
+   "count": null,
+   "count_why": "cannot_tell"
+  },
+  {
+   "what": "file",
+   "why": "not_in_package",
+   "chat": "c1",
+   "from": "792a102249597bd9-0025",
+   "to": "792a102249597bd9-0025",
+   "name": "微信图片_202605040810_2.png",
+   "count": 1
+  },
+  {
+   "what": "file",
+   "why": "damaged_in_package",
+   "chat": "c1",
+   "from": "22940c015a818909-0015",
+   "to": "22940c015a818909-0015",
+   "name": "微信图片_202605102007_1.png",
+   "count": 1
+  },
+  {
+   "what": "order",
+   "why": "overlap_unclear",
+   "chat": "c2",
+   "from": "f160d4303194a886-0014",
+   "to": "5407095aa708946d-0001",
+   "count": null,
+   "count_why": "cannot_tell"
+  },
+  {
+   "what": "order",
+   "why": "no_time",
+   "chat": "c2",
+   "from": "30a53f331b177403-0001",
+   "to": "30a53f331b177403-0001",
+   "count": null,
+   "count_why": "cannot_tell"
+  }
+ ]
+}
