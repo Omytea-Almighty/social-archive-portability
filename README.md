@@ -54,3 +54,8 @@ We welcome a future community of contributors working on source adapters, portab
 - [Architecture proposal — 中文](docs/ARCHITECTURE.zh.md)
 - [Roadmap — 中文](docs/ROADMAP.zh.md)
 - [Contribution outline](CONTRIBUTING.md)
+
+<!-- OMYTEA_ORG_SYNC_README_START -->
+> **Organization source of truth:** [`Omytea-Almighty/social-archive-portability`](https://github.com/Omytea-Almighty/social-archive-portability). Humans and agents must read [`ORG-SYNC.md`](ORG-SYNC.md) before working. Managed commit/rewrite hooks queue reviewed commits; ordinary direct push is denied; registered linked worktrees are supported. Automation never stages or commits dirty work, changes visibility, or bypasses hooks.
+> This repository is public: every intentional commit is a publication decision. Secret scanning is not a privacy, PII, licensing, research, or commercial-sensitivity review.
+<!-- OMYTEA_ORG_SYNC_README_END -->
